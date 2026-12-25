@@ -1,0 +1,47 @@
+{
+  "first_price": "2022-01-07",
+  "last_price": "2025-07-18",
+  "test_start": "2024-01-12",
+  "test_weeks": 80,
+  "data_warnings": [],
+  "results": {
+    "sp500": {
+      "annual_return": 0.20976589787818356,
+      "annual_volatility": 0.15803919016379706,
+      "sharpe": 0.9884313154588045,
+      "max_drawdown": -0.1697372879844481
+    },
+    "equal": {
+      "annual_return": 0.1439102954361553,
+      "annual_volatility": 0.11762402894986385,
+      "sharpe": 0.8035016211684446,
+      "max_drawdown": -0.12915283584515902
+    },
+    "min_variance": {
+      "annual_return": 0.10519755691091803,
+      "annual_volatility": 0.0968666487727225,
+      "sharpe": 0.5967651441357008,
+      "max_drawdown": -0.09047503588939254
+    },
+    "max_sharpe": {
+      "annual_return": 0.14209450310737215,
+      "annual_volatility": 0.13755847144273786,
+      "sharpe": 0.6942984912966271,
+      "max_drawdown": -0.1779633082904447
+    }
+  },
+  "sharpe_gap_95pct": {
+    "equal_minus_sp500": [
+      -0.8240810053074573,
+      0.4423522913110079
+    ],
+    "min_variance_minus_sp500": [
+      -1.3550686836885546,
+      0.6667439262728975
+    ],
+    "max_sharpe_minus_sp500": [
+      -0.727076886045517,
+      0.2653248494340779
+    ]
+  }
+}
